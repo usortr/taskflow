@@ -2,10 +2,10 @@
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
 		<Metadata name="Catalog.Пользователи" id="a5f6d6a2-1155-4819-931d-00f6a0090b0b" configVersion="e6e5e585abc72648a75dae2b2ff4f1b600000000"/>
-		<Metadata name="CommonModule.ИмпортПользователейСервер" id="9c98f809-cad2-4053-9ad2-34ecf92fbc45" configVersion="2f1af456b0427d41b4f653a962f6626700000000"/>
-		<Metadata name="CommonModule.ИмпортПользователейСервер.Module" id="9c98f809-cad2-4053-9ad2-34ecf92fbc45.0" configVersion="09f6142be48d6243ad13039e7e3f46b000000000"/>
+		<Metadata name="CommonModule.ИмпортПользователейСервер" id="9c98f809-cad2-4053-9ad2-34ecf92fbc45" configVersion="50db2fa25e75af408f4112b7729a304100000000"/>
+		<Metadata name="CommonModule.ИмпортПользователейСервер.Module" id="9c98f809-cad2-4053-9ad2-34ecf92fbc45.0" configVersion="98365c7fef6faa4eb3997ba77688f5f000000000"/>
 		<Metadata name="Configuration.Конфигурация" id="08347f53-ad4a-4693-a2e8-3bbc7d8320cf" configVersion="8a5519cf62fd734ba7805380e6344b5d00000000"/>
-		<Metadata name="Document.Задачи" id="97de7bf5-0ad1-4d72-a0dd-d2dfa6298ac7" configVersion="f918255579fe8a4ea7fb795bc79033b600000000">
+		<Metadata name="Document.Задачи" id="97de7bf5-0ad1-4d72-a0dd-d2dfa6298ac7" configVersion="3215522b51e9004e9b62ad908952518300000000">
 			<Metadata name="Document.Задачи.TabularSection.Задачи" id="3c89c8eb-114f-4b35-8c3a-38c1ac1f66aa"/>
 			<Metadata name="Document.Задачи.Attribute.Пользователь" id="3cf4af72-b4e8-4ab2-85c6-93b1b9f0ebfc"/>
 			<Metadata name="Document.Задачи.TabularSection.Задачи.Attribute.ОценкаЧасы" id="546b1136-9743-4d5c-ba2e-a402e08db3b1"/>
@@ -23,7 +23,7 @@
 			<Metadata name="Document.РегистрацияДанных.TabularSection.ОбщаяИнформация" id="dea9405c-9c2f-4634-bbe7-41b6cf2f8bf4"/>
 		</Metadata>
 		<Metadata name="Document.РегистрацияДанных.ObjectModule" id="c0989019-38e2-4d0e-a50b-99e40ea12641.0" configVersion="d5a390b7e7938343a3fb7b9ae59874a400000000"/>
-		<Metadata name="Document.ЧасыЗатраты" id="d32f97d7-f267-42ca-8121-f917a62c6a78" configVersion="821bc3610e4cc340b75e5a97dac128cc00000000">
+		<Metadata name="Document.ЧасыЗатраты" id="d32f97d7-f267-42ca-8121-f917a62c6a78" configVersion="b9dbbaca1af5d84389f756952d09c87400000000">
 			<Metadata name="Document.ЧасыЗатраты.TabularSection.Часы.Attribute.Дата" id="26389ec6-c43e-4781-998f-28ead347d160"/>
 			<Metadata name="Document.ЧасыЗатраты.TabularSection.Часы.Attribute.Часы" id="79c3369c-7579-46b9-8cd2-f4a16659f221"/>
 			<Metadata name="Document.ЧасыЗатраты.Attribute.Пользователь" id="b4d12626-999f-4d93-8027-3a3266d21e05"/>
@@ -35,17 +35,23 @@
 			<Metadata name="Enum.role.EnumValue.worker" id="48c68a6d-69ee-41a4-8ab7-d8b7ed9a8fe8"/>
 			<Metadata name="Enum.role.EnumValue.teamlead" id="d5ea1007-a71d-44bc-aab8-5ec6b5b75d93"/>
 		</Metadata>
-		<Metadata name="HTTPService.import" id="fde76299-6d0a-44fa-bd60-80456fac943f" configVersion="6a53883a7b457b4980f62d7549d3fbe100000000">
+		<Metadata name="HTTPService.import" id="fde76299-6d0a-44fa-bd60-80456fac943f" configVersion="88302f854b39854eb159efdd70d4fa2800000000">
 			<Metadata name="HTTPService.import.URLTemplate.hours" id="0c771e71-8585-4e7b-8ca2-c572ecc2f514"/>
 			<Metadata name="HTTPService.import.URLTemplate.tasks.Method.tasks" id="145d8c17-0394-488e-8add-2d1ae49b018b"/>
+			<Metadata name="HTTPService.import.URLTemplate.tasksExport.Method.exportTasks" id="213fb6a7-e880-493a-93b7-e5a7c71a308c"/>
 			<Metadata name="HTTPService.import.URLTemplate.users" id="24f966b0-f249-4f39-b818-21b74df4e0eb"/>
+			<Metadata name="HTTPService.import.URLTemplate.tasksExport" id="30180b54-503d-41d5-aed3-2705f713a444"/>
 			<Metadata name="HTTPService.import.URLTemplate.tasks" id="33db3464-6f78-4886-a4d8-7c90ad794731"/>
 			<Metadata name="HTTPService.import.URLTemplate.users.Method.users" id="3b432ad7-a704-4b65-8071-9fb0bad77afe"/>
 			<Metadata name="HTTPService.import.URLTemplate.hours.Method.hours" id="5531e6d5-3a51-4a5d-9079-cd44c241bece"/>
 			<Metadata name="HTTPService.import.URLTemplate.export" id="564e9ff3-b7d7-48d9-b58d-7caf04a2a2e9"/>
+			<Metadata name="HTTPService.import.URLTemplate.hoursExport" id="7c3c6f0c-5f0f-430a-852a-12a928f630d5"/>
 			<Metadata name="HTTPService.import.URLTemplate.export.Method.report" id="85fb6aac-065c-47ab-a68f-9fd848f3a322"/>
+			<Metadata name="HTTPService.import.URLTemplate.usersExport.Method.exportUsers" id="90cbc6aa-3455-4b70-bdc4-096116bcc9ed"/>
+			<Metadata name="HTTPService.import.URLTemplate.hoursExport.Method.exportHours" id="c470a644-9707-4492-8458-36defbd096ee"/>
+			<Metadata name="HTTPService.import.URLTemplate.usersExport" id="ee235733-5a67-4a59-a8f3-a63306529a86"/>
 		</Metadata>
-		<Metadata name="HTTPService.import.Module" id="fde76299-6d0a-44fa-bd60-80456fac943f.0" configVersion="8fdabf1ac8039e4db16fd1d32760b5f500000000"/>
+		<Metadata name="HTTPService.import.Module" id="fde76299-6d0a-44fa-bd60-80456fac943f.0" configVersion="7d15087198c0854ba4b67117e94a3e7200000000"/>
 		<Metadata name="InformationRegister.РегистрСведений1" id="01dcca46-2fd3-46ce-a0c8-e0ae509fb533" configVersion="82db7b71fdb0d74cb466a07e0121f8ca00000000">
 			<Metadata name="InformationRegister.РегистрСведений1.Resource.ОценкаЧасы" id="01b63e35-bab5-4557-adb5-58728eb94129"/>
 			<Metadata name="InformationRegister.РегистрСведений1.Dimension.Дата" id="27bd761c-5faf-46a2-a3a1-0ed2e2f69e37"/>

@@ -131,6 +131,93 @@
 					</Method>
 				</ChildObjects>
 			</URLTemplate>
+			<URLTemplate uuid="ee235733-5a67-4a59-a8f3-a63306529a86">
+				<Properties>
+					<Name>usersExport</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Users export</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/export/users</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="90cbc6aa-3455-4b70-bdc4-096116bcc9ed">
+						<Properties>
+							<Name>exportUsers</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Export users</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>usersExport</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="30180b54-503d-41d5-aed3-2705f713a444">
+				<Properties>
+					<Name>tasksExport</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Tasks export</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/export/tasks</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="213fb6a7-e880-493a-93b7-e5a7c71a308c">
+						<Properties>
+							<Name>exportTasks</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Export tasks</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>tasksExport</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="7c3c6f0c-5f0f-430a-852a-12a928f630d5">
+				<Properties>
+					<Name>hoursExport</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Hours export</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/export/hours</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="c470a644-9707-4492-8458-36defbd096ee">
+						<Properties>
+							<Name>exportHours</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Export hours</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>exportHours</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
 		</ChildObjects>
 	</HTTPService>
 </MetaDataObject>
