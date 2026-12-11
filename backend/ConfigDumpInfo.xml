@@ -35,7 +35,7 @@
 			<Metadata name="Enum.role.EnumValue.worker" id="48c68a6d-69ee-41a4-8ab7-d8b7ed9a8fe8"/>
 			<Metadata name="Enum.role.EnumValue.teamlead" id="d5ea1007-a71d-44bc-aab8-5ec6b5b75d93"/>
 		</Metadata>
-		<Metadata name="HTTPService.import" id="fde76299-6d0a-44fa-bd60-80456fac943f" configVersion="88302f854b39854eb159efdd70d4fa2800000000">
+		<Metadata name="HTTPService.import" id="fde76299-6d0a-44fa-bd60-80456fac943f" configVersion="9856c38a68c9e240b5f5d4e017b8114b00000000">
 			<Metadata name="HTTPService.import.URLTemplate.hours" id="0c771e71-8585-4e7b-8ca2-c572ecc2f514"/>
 			<Metadata name="HTTPService.import.URLTemplate.tasks.Method.tasks" id="145d8c17-0394-488e-8add-2d1ae49b018b"/>
 			<Metadata name="HTTPService.import.URLTemplate.tasksExport.Method.exportTasks" id="213fb6a7-e880-493a-93b7-e5a7c71a308c"/>
@@ -51,7 +51,7 @@
 			<Metadata name="HTTPService.import.URLTemplate.hoursExport.Method.exportHours" id="c470a644-9707-4492-8458-36defbd096ee"/>
 			<Metadata name="HTTPService.import.URLTemplate.usersExport" id="ee235733-5a67-4a59-a8f3-a63306529a86"/>
 		</Metadata>
-		<Metadata name="HTTPService.import.Module" id="fde76299-6d0a-44fa-bd60-80456fac943f.0" configVersion="7d15087198c0854ba4b67117e94a3e7200000000"/>
+		<Metadata name="HTTPService.import.Module" id="fde76299-6d0a-44fa-bd60-80456fac943f.0" configVersion="b8d51399ebdd704ba53531fc978303dd00000000"/>
 		<Metadata name="InformationRegister.РегистрСведений1" id="01dcca46-2fd3-46ce-a0c8-e0ae509fb533" configVersion="82db7b71fdb0d74cb466a07e0121f8ca00000000">
 			<Metadata name="InformationRegister.РегистрСведений1.Resource.ОценкаЧасы" id="01b63e35-bab5-4557-adb5-58728eb94129"/>
 			<Metadata name="InformationRegister.РегистрСведений1.Dimension.Дата" id="27bd761c-5faf-46a2-a3a1-0ed2e2f69e37"/>
